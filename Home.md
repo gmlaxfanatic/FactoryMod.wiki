@@ -147,6 +147,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 	384 Sandstone for 512 Sand using 16 Charcoal
 
+	768 Bottle for 256 Sand using 24 Charcoal
+
 **Ore Smelter** - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond
 
 	384 Coal for 128 Coal Ore using 6 Charcoal
